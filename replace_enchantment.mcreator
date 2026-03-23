@@ -72,9 +72,9 @@
   },
   "metadata": {
     "files": [
-      "src/main/java/replace_enchant/ReplaceEnchantmentMod.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/resources/META-INF/neoforge.mods.toml"
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/replace_enchant/ReplaceEnchantmentMod.java"
     ]
   },
   "foldersRoot": {
@@ -84,7 +84,7 @@
   "workspaceSettings": {
     "modid": "replace_enchantment",
     "modName": "Replace Enchantment",
-    "version": "1.0",
+    "version": "1.1",
     "description": "Provides a new enchantment that replaces the block you broke with the one in your off hand!",
     "author": "CoolGuyWithAPen",
     "websiteURL": "https://modrinth.com/user/CoolGuyWithAPen",

@@ -45,11 +45,12 @@ public class ReplaceprocedureProcedure {
 			ReplaceEnchantmentMod.queueServerWork(1, () -> {
 				world.setBlock(BlockPos.containing(x, y, z),
 						((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()), 3);
-				if (!(getEntityGameType(entity) == GameType.CREATIVE)) {
+				if (!(((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()).getBlock() == Blocks.AIR)
+						&& !(getEntityGameType(entity) == GameType.CREATIVE)) {
 					if (entity instanceof LivingEntity _entity) {
-						ItemStack _setstack10 = (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).copy();
-						_setstack10.setCount((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getCount() - 1);
-						_entity.setItemInHand(InteractionHand.OFF_HAND, _setstack10);
+						ItemStack _setstack13 = (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).copy();
+						_setstack13.setCount((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getCount() - 1);
+						_entity.setItemInHand(InteractionHand.OFF_HAND, _setstack13);
 						if (_entity instanceof Player _player)
 							_player.getInventory().setChanged();
 					}
