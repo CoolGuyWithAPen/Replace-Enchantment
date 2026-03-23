@@ -90,6 +90,7 @@
     "websiteURL": "https://modrinth.com/user/CoolGuyWithAPen",
     "license": "MIT License",
     "serverSideOnly": false,
+    "modPicture": "replace_enchantment",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],
